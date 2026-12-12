@@ -82,8 +82,8 @@ This app is built solely for educational purposes, and by using it, users agree 
 terms:
 
 1. Non-commercial Use: Story App is not to be used for any commercial activities.
-2. Third-party API Use: The API is provided from an external source and users should acknowledge
-   that it is for learning purposes only.
+2. Third-party API Use: This project use [API](https://story-api.dicoding.dev/v1/) provided by [Dicoding Indonesia](https://dicoding.com/).
+All rights to the API and its associated resources belong to [Dicoding Indonesia](https://dicoding.com/).
 3. User Content: Users are responsible for the stories they post. No inappropriate, offensive, or
    illegal content is allowed.
 4. Privacy: Users should avoid sharing any personal, sensitive, or private information within the
